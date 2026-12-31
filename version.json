@@ -1,25 +1,78 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.47",
-  "receiverVersion": "1.0.26",
-  "date": "2026-12-03",
+  "versionCode": 53,
+  "versionName": "1.0.53",
+  "receiverVersion": "1.0.31",
+  "date": "2026-12-31",
   "notes": {
     "tr": [
-      "Altyazıların karışma sorunu çözüldü",
-      "Altyazı kutusu metin uzunluğuna göre değişiyor",
-      "Karakterlerin diyalog çakışması çözüldü",
-      "Performans iyileştirme"
+      "⚠️ ÖNEMLİ GÜNCELLEME: Bu sürüme güncellemeniz şiddetle tavsiye edilir!",
+      "Tam ekran çeviri fonksiyonu geliştirildi.",
+      "Çeviri ve kalite iyileştirmeleri yapıldı.",
+      "Hata düzeltmeleri (bug fixes).",
+      "Tam ekran çeviri artık yazının tam üstüne, aynı eğim, renk, boyut ve en yakın yazı tipiyle geliyor.",
+      "Tam ekran modunda altyazı da oyunun kendi altyazısının kutusuna, benzer yazı tipiyle yerleşiyor; harita, telefon, kapak ve “Show text” panelleri çevriliyor.",
+      "Tuş ipuçları (“Run R2”), plakalar, konteyner yazıları ve marka adları çevrilmiyor.",
+      "TV bağlantısı kopunca verici 30 saniye içinde kendini durduruyor.",
+      "Altyazının İngilizce kalması, araya yabancı harfler veya açıklamalar girmesi giderildi.",
+      "OCR çözünürlüğü 1280 px’e çıkarıldı; konuşan adından sonraki “:” daha az kaçıyor.",
+      "Devam eden konuşmada yeni satır öncekinin altına geliyor.",
+      "Aynı altyazının tekrar tekrar ve farklı anlamlarla çevrilmesi giderildi.",
+      "Konuşan kişinin tanımı da çevriliyor (ör. “Old fisherman:” → “Yaşlı Balıkçı:”); özel adlar aynı kalıyor.",
+      "İki nokta ve saat içeren cümleler (ör. “10:30”) artık tam çevriliyor.",
+      "Kısa ve birbirine benzeyen diyaloglar atlanmıyor.",
+      "Çeviri hatasında satır kaybolmuyor, yeniden deneniyor.",
+      "Karakter adları başka kelimelerin içini bozmuyor.",
+      "Samsung/LG TV’lerde dahili PS5 bağlantısıyla altyazı gösterimi eklendi.",
+      "Japonca, Korece ve Çince altyazı okuma eklendi.",
+      "Küfür filtresi genişletildi.",
+      "Varsayılan altyazı fontu değişti."
     ],
     "en": [
-      "Fixed subtitle mixing issues",
-      "Subtitle box dynamically resizes based on text length",
-      "Fixed character dialogue overlap collisions",
-      "Performance improvements"
+      "⚠️ IMPORTANT UPDATE: Updating to this version is strongly recommended!",
+      "Full-screen translation improvements.",
+      "Translation and quality improvements.",
+      "Bug fixes.",
+      "Full-screen translations now sit exactly on the original text with the same tilt, colours, size and closest font.",
+      "In full-screen mode subtitles also fill the game's own subtitle box in a matching font; maps, phones, covers and “Show text” panels are translated.",
+      "Button hints (“Run R2”), licence plates, container markings and brand names are left alone.",
+      "The sender stops itself within 30 seconds after the TV connection is lost.",
+      "Fixed captions left in the source language or mixed with foreign letters and explanations.",
+      "OCR resolution raised to 1280 px; the colon after a speaker name is missed less often.",
+      "In a continuing conversation the new line appears below the previous one.",
+      "Fixed the same subtitle being translated repeatedly with different meanings.",
+      "Speaker descriptions are now translated too (e.g. “Old fisherman:”); personal names stay as they are.",
+      "Sentences with a colon or a time (e.g. “10:30”) are now translated in full.",
+      "Short, similar lines are no longer skipped.",
+      "A line is retried instead of lost when translation fails.",
+      "Character names no longer corrupt other words.",
+      "Samsung/LG TVs now show captions when using the built-in PS5 connection.",
+      "Added OCR for Japanese, Korean and Chinese subtitles.",
+      "Broader profanity filter.",
+      "New default caption font."
     ]
   },
-  "sender": "https://github.com/jacarew/jcrw-caption/releases/download/v1.0.47/app-companion-1.0.47-release.apk",
-  "receiver": "https://github.com/jacarew/jcrw-caption/releases/download/v1.0.44/jcrw-tv-receiver-1.0.26-universal.apk",
+  "sender": "https://github.com/jacarew/jcrw-caption/releases/download/v1.0.53/app-companion-1.0.53-release.apk",
+  "receiver": "https://github.com/jacarew/jcrw-caption/releases/download/v1.0.53/jcrw-tv-receiver-1.0.31-universal.apk",
+  "source": "https://github.com/jacarew/jcrw-caption/releases/download/v1.0.53/jcrw-source-1.0.53.zip",
   "history": [
+    {
+      "versionName": "1.0.47",
+      "date": "2026-12-03",
+      "notes": {
+        "tr": [
+          "Altyazıların karışma sorunu çözüldü",
+          "Altyazı kutusu metin uzunluğuna göre değişiyor",
+          "Karakterlerin diyalog çakışması çözüldü",
+          "Performans iyileştirme"
+        ],
+        "en": [
+          "Fixed subtitle mixing issues",
+          "Subtitle box dynamically resizes based on text length",
+          "Fixed character dialogue overlap collisions",
+          "Performance improvements"
+        ]
+      }
+    },
     {
       "versionName": "1.0.46",
       "date": "2026-11-27",
@@ -47,6 +100,20 @@
           "The app can now continue running in the background.",
           "Added a full-screen translation shortcut for in-game books, messages, and notes.",
           "Performance and interface improvements."
+        ]
+      }
+    },
+    {
+      "versionName": "1.0.44",
+      "date": "2026-11-07",
+      "notes": {
+        "tr": [
+          "Logo ve arayüz yenilendi.",
+          "Kararlılık ve performans iyileştirmeleri; altyazı kutusu boyut düzeltmeleri."
+        ],
+        "en": [
+          "New logo and refreshed interface.",
+          "Stability and performance improvements; subtitle box sizing fixes."
         ]
       }
     },
@@ -215,15 +282,25 @@
       }
     }
   ],
-  "receiverDate": "2026-11-26",
+  "receiverDate": "2026-12-31",
   "receiverNotes": {
     "tr": [
-      "Logo güncellendi.",
-      "Kararlılık ve görsel sunum iyileştirildi."
+      "Oyunun altyazısının üstüne gelen çeviri artık küçülmüyor; sığmazsa kutu genişliyor.",
+      "Tam ekran çeviriler özgün yazının üstüne, kutusundan taşmadan yerleşiyor (telefonda 1.0.53 gerekir).",
+      "Bağlantı göstergesi 5 saniye sonra kayboluyor (OLED yanığına karşı).",
+      "Tam ekran çeviri desteği eklendi; kutular üst üste binmiyor.",
+      "Uzun altyazılar okunma süresi kadar ekranda kalıyor.",
+      "Wi-Fi kesintisinden sonra alıcı kilitlenmiyor.",
+      "Android 6 ve 7 uyumluluğu düzeltildi."
     ],
     "en": [
-      "Logo updated.",
-      "Stability and performance improvements."
+      "Translations over the game's subtitle no longer shrink; the box widens instead.",
+      "Full-screen translations cover the original text without leaving its box (needs phone app 1.0.53).",
+      "The connection indicator disappears after 5 seconds (OLED burn-in protection).",
+      "Added full-screen translation; boxes no longer overlap.",
+      "Long captions stay on screen long enough to read.",
+      "The receiver no longer locks up after a Wi-Fi drop.",
+      "Fixed Android 6 and 7 compatibility."
     ]
   }
 }
